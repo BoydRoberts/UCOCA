@@ -178,7 +178,6 @@
   h3{font-size:16px;font-weight:700;margin:0 0 8px;letter-spacing:.01em}
   p{max-width:var(--prose)}
   .lead{font-size:19px;line-height:1.55;max-width:var(--prose)}
-  .caption{font-size:14px;color:var(--ink-soft);margin-top:16px;max-width:var(--prose)}
 
   /* divisions */
   .divs{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;max-width:var(--prose);border-top:1px solid var(--ink)}
@@ -199,6 +198,10 @@
     font-weight:700;font-size:13px;color:var(--gold)}
   .case b{display:block;font-size:17px;margin-bottom:5px}
   .case span{color:var(--ink-soft);font-size:16px}
+  .case .body{color:var(--ink-soft);font-size:16px}
+  .case .body p{margin:0 0 10px;max-width:none}
+  .case .body p:last-child{margin-bottom:0}
+  .case .body b{display:inline;font-size:inherit;color:var(--ink);margin:0}
   .case.plain li{padding-left:0}
   .case.plain li::before{content:none}
 
@@ -209,10 +212,6 @@
   .ask .lead{color:#DCE3EC}
   .ask a{color:var(--paper)}
   .ask a:hover{color:var(--gold)}
-  .ask .num{font-family:"Newsreader",Georgia,serif;font-weight:300;
-    font-size:clamp(28px,4.6vw,42px);line-height:1.17;color:var(--paper);
-    margin:0 0 26px;max-width:none;letter-spacing:-.015em}
-  .ask .num b{font-weight:500;color:var(--gold)}
   .ask .sig{margin-top:34px;padding-top:24px;border-top:1px solid #23334B;
     color:#8E9AAC;font-size:15px}
   .ask .sig a{font-weight:700;white-space:nowrap}
@@ -228,13 +227,6 @@
   .against .ans em{font-style:normal;font-weight:700;color:var(--ink)}
   .against .ans p{margin:0 0 10px;max-width:none}
   .against .ans p:last-child{margin-bottom:0}
-
-  .worst{margin-top:42px;padding-top:30px;border-top:1px solid #23334B}
-  .worst h3{color:var(--paper);font-family:"Newsreader",Georgia,serif;
-    font-size:clamp(20px,2.6vw,26px);font-weight:400;margin:0 0 18px;letter-spacing:-.01em}
-  .gate{margin-top:34px;padding-top:24px;border-top:1px solid #23334B}
-  .gate p{color:#DCE3EC;margin:0 0 14px}
-  .gate .hard{color:var(--paper);font-weight:500}
 
   .history{display:grid;grid-template-columns:auto 1fr;gap:0 26px;margin-top:28px;max-width:var(--prose)}
   .history dt{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;
@@ -261,9 +253,6 @@
   .qa .a .quote{border-left:2px solid var(--gold);padding-left:18px;font-style:italic}
   .qa .a .cta{color:var(--ink);font-weight:500}
   .qa .a a{color:var(--ink);font-weight:700;white-space:nowrap}
-  .qa-group{margin:46px 0 0;font-size:13px;font-weight:700;letter-spacing:.08em;
-    text-transform:uppercase;color:var(--gold)}
-  .qa-group:first-child{margin-top:0}
 
   footer{font-size:13.5px;color:var(--ink-soft);border-top:1px solid var(--rule)}
   footer.wrap{padding-top:20px;padding-bottom:80px}
@@ -343,11 +332,12 @@
 <section class="wrap">
   <h2>Why UCO?</h2>
   <ol class="case plain">
-    <li><b>UCO is transformative.</b><span>Most charitable, political, and philanthropic contributions influence short-term outcomes.</span></li>
-    <li><b>UCO is permanent.</b><span>A constitutional amendment cannot be cancelled without the approval of the voters.</span></li>
-    <li><b>UCO funds itself.</b><span>The Treasurer issues bonds to build UCO. Tuition &ndash; capped at the actual cost of delivering each course &ndash; repays those bonds and covers all expenses.</span></li>
-    <li><b>Benefits dwarf costs.</b><span>Education is always the answer. The public will have full access to all public knowledge at no cost. For credit students will have full access to the highest quality education at a very low cost. The taxpayer will not be impacted.</span></li>
-    <li><b>The return is measurable.</b><span>Congress&rsquo;s Joint Economic Committee studied the GI Bill in 1988 and estimated its college benefits returned between $5 and $12.50 for every dollar spent. That bill put 2.2 million veterans through college and built the postwar middle class. UCO asks for one million dollars once, and then pays for itself.</span></li>
+    <li><b>UCO is transformative, permanent, and self-funding.</b><span>Most charitable, political, and philanthropic contributions influence short-term outcomes. Not UCO. A constitutional amendment cannot be cancelled without the approval of the voters. The Treasurer issues bonds to build UCO, and tuition &ndash; capped at the actual cost of delivering each course &ndash; repays those bonds and covers all expenses.</span></li>
+    <li><b>Benefits dwarf costs.</b><div class="body">
+      <p><b>The cost.</b> One million dollars, once, from a private funder. Zero cost to the taxpayer. The State Treasurer issues the bonds that build UCO, and tuition repays them.</p>
+      <p><b>The benefit.</b> Education grows the economy. Educated people earn more, pay more in taxes, and raise children who do the same. The GI Bill is the measurable example: Congress&rsquo;s Joint Economic Committee studied it in 1988 and found its college benefits returned between $5 and $12.50 to the economy for every dollar spent. That return was earned on billions of taxpayer dollars.</p>
+      <p>UCO&rsquo;s cost side is one million dollars of private money. Its benefit side is a permanent public university.</p>
+    </div></li>
   </ol>
 </section>
 
